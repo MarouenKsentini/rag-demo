@@ -162,4 +162,4 @@ curl -X POST http://127.0.0.1:8000/ask \
 
 ### 3. Interactive OpenAPI Docs
 
-Navigate to `http://127.0.0.1:8000/docs` to test all endpoints using FastAPI's built-in Swagger UI.
+Navigate to `http://127.0.0.1:8000/docs` to test all endpoints using FastAPI's built-in Swagger UI.# rag-demo
